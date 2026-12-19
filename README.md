@@ -1,5 +1,5 @@
 <p>
-  <a href="https://t.me/LunatisBot"><picture>
+  <a href="https://t.me/lunatis"><picture>
     <source media="(max-width: 720px)" srcset="./assets/cover-mobile.svg">
     <img width="100%" src="./assets/cover.svg" alt="Rostislav N. · inversia · I built Lunatis, a crypto wallet for Telegram."></picture></a>
 </p>
