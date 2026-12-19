@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/LunatisBot"><picture>
+  <a href="https://t.me/lunatis"><picture>
     <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/lunatis-dark-mobile.svg">
     <source media="(max-width: 720px)" srcset="./assets/lunatis-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/lunatis-dark.svg">
-    <img width="49%" src="./assets/lunatis-light.svg" alt="Lunatis Wallet · @LunatisBot"></picture></a>
+    <img width="49%" src="./assets/lunatis-light.svg" alt="Lunatis Wallet · @lunatis"></picture></a>
   <a href="https://t.me/inversia89"><picture>
     <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/telegram-dark-mobile.svg">
     <source media="(max-width: 720px)" srcset="./assets/telegram-light-mobile.svg">
