@@ -22,6 +22,6 @@
     <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark-mobile.svg">
     <source media="(max-width: 720px)" srcset="./assets/stack-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <img width="100%" src="./assets/stack-light.svg" alt="TypeScript, Node.js, Telegram, TON, PostgreSQL, Prisma, Docker, Git">
+    <img width="100%" src="./assets/stack-light.svg" alt="TypeScript, Node.js, Telegram, TON, PostgreSQL, Docker, Git">
   </picture>
 </p>
